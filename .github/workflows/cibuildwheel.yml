@@ -19,6 +19,7 @@ jobs:
     with:
       wheel-name-pattern: "murmurhash-*.whl"
       pure-python: false
+      os-matrix: '["ubuntu-latest", "ubuntu-24.04-arm", "ubuntu-24.04-riscv", "windows-latest", "windows-11-arm", "macos-15-intel", "macos-latest"]'
     secrets:
       gh-token: ${{ secrets.GITHUB_TOKEN }}
 
